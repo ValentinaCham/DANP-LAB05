@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#e0d2ff",
+                        "surface-container-high": "#e2e7ff",
+                        "on-background": "#131b2e",
+                        "primary": "#4f378a",
+                        "error": "#ba1a1a",
+                        "primary-container": "#6750a4",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#765b00",
+                        "inverse-surface": "#283044",
+                        "on-surface-variant": "#494551",
+                        "on-primary-fixed-variant": "#4f378a",
+                        "tertiary-fixed": "#ffdf93",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#dae2fd",
+                        "on-secondary-fixed-variant": "#4b4263",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary": "#ffffff",
+                        "surface": "#faf8ff",
+                        "surface-tint": "#6750a4",
+                        "on-primary-fixed": "#22005d",
+                        "inverse-on-surface": "#eef0ff",
+                        "secondary-container": "#e1d4fd",
+                        "secondary": "#63597c",
+                        "surface-container": "#eaedff",
+                        "on-secondary-fixed": "#1f1635",
+                        "surface-dim": "#d2d9f4",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#cbc4d2",
+                        "primary-fixed-dim": "#cfbcff",
+                        "background": "#faf8ff",
+                        "secondary-fixed": "#e9ddff",
+                        "inverse-primary": "#cfbcff",
+                        "on-tertiary-fixed": "#241a00",
+                        "outline": "#7a7582",
+                        "surface-container-highest": "#dae2fd",
+                        "tertiary-fixed-dim": "#e7c365",
+                        "surface-bright": "#faf8ff",
+                        "secondary-fixed-dim": "#cdc0e9",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f2f3ff",
+                        "on-surface": "#131b2e",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#503d00",
+                        "tertiary-container": "#c9a74d",
+                        "on-secondary-container": "#645a7d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "sm": "1rem",
+                        "md": "1.5rem",
+                        "lg": "2.5rem",
+                        "xl": "4rem",
+                        "base": "4px",
+                        "xs": "0.5rem",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "display": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .elevation-1 { box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.04); }
+        .elevation-2 { box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-gutter w-full sticky top-0 z-50 bg-surface dark:bg-background h-16">
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-surface-variant/50 transition-colors active:scale-95">
+<span class="material-symbols-outlined text-on-surface">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface dark:text-on-background">Modular Store</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-surface-variant/50 transition-colors active:scale-95">
+<span class="material-symbols-outlined text-primary">favorite</span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-variant/50 transition-colors active:scale-95">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+</button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-4 md:px-gutter pb-32">
+<!-- Search Bar Section -->
+<section class="mt-6">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-outline">search</span>
+<input class="w-full h-14 pl-12 pr-4 rounded-xl border-none bg-surface-container-low text-on-surface focus:ring-2 focus:ring-primary transition-all font-body-md" placeholder="Buscar productos..." type="text"/>
+</div>
+</section>
+<!-- Theme Selection Pills -->
+<section class="mt-8">
+<h2 class="font-label-md text-label-md text-outline uppercase tracking-wider mb-4">Temas Disponibles</h2>
+<div class="flex gap-3 flex-wrap">
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-surface border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<div class="w-3 h-3 rounded-full bg-blue-500"></div>
+<span class="font-label-md text-label-md">Blue</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-surface border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<div class="w-3 h-3 rounded-full bg-green-500"></div>
+<span class="font-label-md text-label-md">Green</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-on-primary elevation-1 active:scale-95 transition-all">
+<div class="w-3 h-3 rounded-full bg-white"></div>
+<span class="font-label-md text-label-md">Purple</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-surface border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<div class="w-3 h-3 rounded-full bg-orange-500"></div>
+<span class="font-label-md text-label-md">Orange</span>
+</button>
+</div>
+</section>
+<!-- Category Horizontal Scroll -->
+<section class="mt-10">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Categorías</h2>
+<button class="text-primary font-label-md text-label-md hover:underline">Ver todas</button>
+</div>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-4 -mx-4 px-4">
+<div class="flex-shrink-0 flex items-center gap-3 px-6 py-4 rounded-xl bg-secondary-container text-on-secondary-container font-bold transition-all elevation-1 cursor-pointer">
+<span class="material-symbols-outlined">devices</span>
+<span class="font-body-md text-body-md">Electronics</span>
+</div>
+<div class="flex-shrink-0 flex items-center gap-3 px-6 py-4 rounded-xl bg-surface-container hover:bg-surface-container-highest text-on-surface-variant transition-all cursor-pointer">
+<span class="material-symbols-outlined">watch</span>
+<span class="font-body-md text-body-md">Accessories</span>
+</div>
+<div class="flex-shrink-0 flex items-center gap-3 px-6 py-4 rounded-xl bg-surface-container hover:bg-surface-container-highest text-on-surface-variant transition-all cursor-pointer">
+<span class="material-symbols-outlined">home</span>
+<span class="font-body-md text-body-md">Home</span>
+</div>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="mt-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Product 1: Laptop Gamer -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden elevation-1 hover:elevation-2 transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A premium high-performance gaming laptop with a sleek slate gray metallic finish and thin bezels, shown on a clean white desk in a minimalist studio. The lighting is soft and bright, emphasizing the high-tech modular design and the vibrant purple accent lighting emanating from the keyboard. The overall atmosphere is professional, modern, and high-end, aligning with a light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJBPZdVl5f7ZHXMXMyfcoHiQcjWp77ga8NV94Yt2rThZOWMoa_M5J6z_7t_I-imdvPHReUx8vxbLwEnQ-njT-hXvdh7WY9Q_8LSE6_Whz2az08E9f6EaJvGyFjrIa4R-brIqnPwDFGZ9KLdLzOkWSoBwDrayuof3UR123t6XSBNMVdcEKdQznTKUepSeQTJostJ4IG3awNf76cF7AbHeRXzJWA4U-jjm73Gs2EZih4YAlep02m6X8KMdh2XUCrCR4-0gdYLuLS3qM"/>
+<div class="absolute top-4 right-4">
+<button class="w-10 h-10 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Laptop Gamer</h3>
+<span class="font-headline-md text-headline-md text-primary font-bold">$2500.0</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">RTX 4070 + Ryzen 9, extreme performance for creators and gamers.</p>
+<div class="flex gap-3">
+<button class="flex-1 px-4 py-2 rounded-lg border border-primary text-primary font-label-md text-label-md hover:bg-primary/5 transition-colors active:scale-95">Ver detalle</button>
+<button class="flex-1 px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity active:scale-95">Añadir</button>
+</div>
+</div>
+</div>
+<!-- Product 2: Mechanical Keyboard -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden elevation-1 hover:elevation-2 transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional mechanical keyboard with a minimalist white and lavender color scheme, featuring high-quality PBT keycaps and a compact modular layout. The scene is illuminated by diffused natural light in a pristine modern workspace. Subtle purple RGB lighting glows between the keys, creating a calm yet technologically sophisticated vibe. The image is crisp, focusing on the textures of the materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVJAS3eDL4V7EbPRMbFeVvkqqLpTuWsrcFDHcUCkwl7fIHh0UZ-Ct2ia9jSTUrswRyWx1xQ3K973xfVIhY2V1yHuaLrgnBmk4ecZ5Sb2ARn9njfCAgA9U8dXmQLJCVku-9wbiCDYA_t8TTB-yfOEcg5Hsbq8HJhnF1F2TptFrKlCcZI5g-HEtHkekQiDuKADit8fdFepmA9id_5HJRnZ0r9fzdj_xvyeUsf1EuCgO3zJjL-ABh2FVGSkOOhD2pq1eB9YgcgzMyZHU"/>
+<div class="absolute top-4 right-4">
+<button class="w-10 h-10 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-primary shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Mechanical Keyboard</h3>
+<span class="font-headline-md text-headline-md text-primary font-bold">$120.0</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">RGB Switch Blue, tactile response and modular keycap system.</p>
+<div class="flex gap-3">
+<button class="flex-1 px-4 py-2 rounded-lg border border-primary text-primary font-label-md text-label-md hover:bg-primary/5 transition-colors active:scale-95">Ver detalle</button>
+<button class="flex-1 px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity active:scale-95">Añadir</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-surface dark:bg-surface-container-lowest shadow-sm border-t border-outline-variant">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-sm text-label-sm">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label-sm text-label-sm">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                let ripple = document.createElement('span');
+                ripple.style.position = 'absolute';
+                ripple.style.width = '1px';
+                ripple.style.height = '1px';
+                ripple.style.background = 'rgba(255, 255, 255, 0.3)';
+                ripple.style.borderRadius = '50%';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.transform = 'scale(0)';
+                ripple.style.transition = 'transform 0.5s ease-out, opacity 0.5s ease-out';
+                ripple.style.pointerEvents = 'none';
+                
+                if (this.classList.contains('bg-primary')) {
+                    this.style.position = 'relative';
+                    this.style.overflow = 'hidden';
+                    this.appendChild(ripple);
+                    requestAnimationFrame(() => {
+                        ripple.style.transform = 'scale(200)';
+                        ripple.style.opacity = '0';
+                    });
+                    setTimeout(() => ripple.remove(), 500);
+                }
+            });
+        });
+
+        // Simple Active Category Toggle
+        const categories = document.querySelectorAll('.flex-shrink-0');
+        categories.forEach(cat => {
+            cat.addEventListener('click', () => {
+                categories.forEach(c => {
+                    c.classList.remove('bg-secondary-container', 'text-on-secondary-container', 'font-bold', 'elevation-1');
+                    c.classList.add('bg-surface-container', 'text-on-surface-variant');
+                });
+                cat.classList.add('bg-secondary-container', 'text-on-secondary-container', 'font-bold', 'elevation-1');
+                cat.classList.remove('bg-surface-container', 'text-on-surface-variant');
+            });
+        });
+    </script>
+</body></html>
